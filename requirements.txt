@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+pinecone-client
+langchain-pinecone
+pypdf
+fastapi
+uvicorn
+streamlit
+pydantic
+python-dotenv
+langchain_huggingface
+sentence-transformers
+langchain_groq
