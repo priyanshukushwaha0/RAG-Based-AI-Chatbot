@@ -37,7 +37,7 @@ The system ensures that responses are grounded only in the uploaded PDF, reducin
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/RAG-Based AI Chatbot.git
+   git clone https://github.com/priyanshukushwaha0/RAG-Based AI Chatbot.git
    cd RAG-Based AI Chatbot
    
 2. Create a virtual environment --> python -m venv venv
