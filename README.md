@@ -54,16 +54,17 @@ The system ensures that responses are grounded only in the uploaded PDF, reducin
    Run the Streamlit app --> python -m streamlit run bot.py
 
 
-6. File Structure
+## File Structure
 
- ├── bot.py                        # Streamlit UI
- ├── main.py                       # FastAPI Backend
- ├── rag_graph.py                  # LangGraph RAG Pipeline
- ├── ingest.py                     # PDF Ingestion Script
- ├── requirements.txt              # Python dependencies
- ├── README.md                     # Project description
- ├── data/
-      └── Ebook-Agentic-AI.pdf
+    RAG-Based AI Chatbot
+          ├── bot.py                        # Streamlit UI
+          ├── main.py                       # FastAPI Backend
+          ├── rag_graph.py                  # LangGraph RAG Pipeline
+          ├── ingest.py                     # PDF Ingestion Script
+          ├── requirements.txt              # Python dependencies
+          ├── README.md                     # Project description
+          ├── data/
+               └── Ebook-Agentic-AI.pdf
 
 
 ## Project Architecture
